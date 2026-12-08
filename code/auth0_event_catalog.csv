@@ -1,0 +1,181 @@
+event_code,event_name,event_category,action,cim_datamodel,ocsf_class_uid,detection_priority,source
+acls_summary,Shows the summary of the network ACLs matches for a period of time,attack_protection,info,,0,P2,schema
+actions_execution_failed,Execution of an Action failed,system,failure,,0,P3,schema
+acul_sdk_notice,ACUL SDK Notification,system,info,,0,P3,schema
+api_limit,The maximum number of requests to the Authentication or Management APIs in given time was reached,attack_protection,blocked,,6003,P2,schema
+api_limit_warning,The limit of requests to the Authentication or Management APIs in given time is about to be reached,attack_protection,warning,,6003,P3,schema
+appi,API Peak Performance Rate is initiated,system,info,,0,P3,schema
+ciba_exchange_failed,Failed CIBA Exchange,token_exchange,failure,Authentication,3002,P3,schema
+ciba_exchange_succeeded,Successful CIBA Exchange,token_exchange,success,Authentication,3002,P3,schema
+ciba_start_failed,Failed CIBA Start,authentication,failure,Authentication,3002,P3,schema
+ciba_start_succeeded,Successful CIBA Start,authentication,info,Authentication,3002,P3,schema
+cls,Passwordless Login Code/Link Sent,authentication,info,Authentication,3002,P3,schema
+connected_accounts_connection_failed,User failed to connect a third-party account,account_management,failure,Change,3001,P3,schema
+connected_accounts_connection_succeeded,User successfully connected a third-party account,account_management,success,Change,3001,P2,schema
+connected_accounts_delete_failed,User failed to delete a connected third-party account,account_management,failure,Change,3001,P3,schema
+connected_accounts_delete_succeeded,User successfully deleted a connected third-party account,account_management,success,Change,3001,P3,schema
+cs,Passwordless Login Code Sent,authentication,info,Authentication,3002,P3,schema
+custom_domain_verification_failed,Failed to Verify the Custom Domain,admin_change,failure,Change,6003,P3,schema
+depnote,Deprecation Notice,system,info,,0,P3,schema
+directory_sync_completed,Directory synchronization has completed,account_management,success,Change,3001,P3,schema
+directory_sync_failed,Directory synchronization has failed,account_management,failure,Change,3001,P3,schema
+directory_sync_started,Directory synchronization has started,account_management,info,Change,3001,P3,schema
+f,Failed Login This is only emitted if the error is not covered by the `fp` or `fu` log types,authentication,failure,Authentication,3002,P2,schema
+failed_on_behalf_of_token_exchange,Failed Exchange via On-Behalf-Of Token Exchange,token_exchange,failure,Authentication,3002,P3,schema
+fce,Failed to change user email,account_management,failure,Change,3001,P3,schema
+fco,Failed due to CORS. Is the origin in the Allowed Origins list for the specified application?,authentication,failure,Authentication,3002,P2,schema
+fcoa,Failed Cross-Origin Authentication,authentication,failure,Authentication,3002,P2,schema
+fcp,Failed Change Password,account_management,failure,Change,3001,P2,schema
+fcph,Failed Post Change Password Hook,account_management,failure,Change,3001,P3,schema
+fcpn,Failed Change Phone Number,account_management,failure,Change,3001,P3,schema
+fcpr,Failed Change Password Request,account_management,failure,Change,3001,P3,schema
+fcpro,Failed to provision a AD/LDAP connector,admin_change,failure,Change,6003,P1,schema
+fcu,Failed to change username,account_management,failure,Change,3001,P3,schema
+fd,Failed to generate delegation token,authentication,failure,Authentication,3002,P3,schema
+fdeac,Failed Device Confirmation - Device Activation Failure,authentication,failure,Authentication,3002,P3,schema
+fdeaz,Failed Device Confirmation - Request Failure,authentication,failure,Authentication,3002,P3,schema
+fdecc,Failed Device Confirmation - User Canceled,authentication,failure,Authentication,3002,P3,schema
+fdeleacft,Failed to Exchange Delegated Authorization Code for Access Token,token_exchange,failure,Authentication,3002,P3,schema
+fdelsa,Failed Delegated Silent Authentication,authentication,failure,Authentication,3002,P3,schema
+fdu,Failed User Deletion,account_management,failure,Change,3001,P3,schema
+feacft,Failed to Exchange Authorization Code for Access Token,token_exchange,failure,Authentication,3002,P3,schema
+feccft,Failed exchange of Access Token for a Client Credentials Grant,token_exchange,failure,Authentication,3002,P2,schema
+fecte,Failed Exchange via Custom Token Exchange,token_exchange,failure,Authentication,3002,P3,schema
+fede,Failed to exchange Device Code for Access Token,token_exchange,failure,Authentication,3002,P3,schema
+federated_logout_failed,Failed to logout of the upstream Identity Provider,authentication,failure,Authentication,3002,P3,schema
+fens,Failed exchange for Native Social Login,authentication,failure,Authentication,3002,P3,schema
+feoobft,Failed exchange of Password and OOB Challenge for Access Token,token_exchange,failure,Authentication,3002,P3,schema
+feotpft,Failed exchange of Password and OTP Challenge for Access Token,token_exchange,failure,Authentication,3002,P3,schema
+fepft,Failed exchange of Password for Access Token,token_exchange,failure,Authentication,3002,P2,schema
+fepotpft,Failed exchange of Passwordless OTP for Access Token,token_exchange,failure,Authentication,3002,P3,schema
+fercft,Failed Exchange of Password and MFA Recovery Code for Access Token,token_exchange,failure,Authentication,3002,P3,schema
+ferrt,Failed Exchange of Rotating Refresh Token. This could occur when reuse is detected.,token_exchange,failure,Authentication,3002,P1,schema
+fertft,Failed Exchange of Refresh Token for Access Token. This could occur if the refresh token is revoked or expired.,token_exchange,failure,Authentication,3002,P2,schema
+feta,Failed token exchange at Token Vault,token_exchange,failure,Authentication,3002,P3,schema
+fi,"Failed to accept a user invitation. This could happen if the user accepts an invitation using a different email address than provided in the invitation, or due to a system failure while provisioning the invitation.",account_management,failure,Change,3001,P3,schema
+flo,Failed Logout,authentication,failure,Authentication,3002,P3,schema
+flows_execution_completed,Flows Execution Completed,system,success,,0,P3,schema
+flows_execution_failed,Flows Execution Failed,system,failure,,0,P3,schema
+fn,Failed Notification,account_management,failure,Change,3001,P3,schema
+forms_submission_failed,Forms Submission Failed,account_management,failure,Change,3001,P3,schema
+forms_submission_succeeded,Forms Submission Succeeded,account_management,success,Change,3001,P3,schema
+fp,Failed login due to invalid password,authentication,failure,Authentication,3002,P2,schema
+fpar,Failed Push Authorization Request,authentication,failure,Authentication,3002,P3,schema
+fpurh,Failed Post User Registration Hook,account_management,failure,Change,3001,P3,schema
+fs,Failed Signup,authentication,failure,Authentication,3002,P2,schema
+fsa,Failed Silent Auth,authentication,failure,Authentication,3002,P2,schema
+fscim,Failed SCIM Operation,account_management,failure,Change,3001,P3,schema
+fu,Failed login due to invalid username,authentication,failure,Authentication,3002,P2,schema
+fui,Failed to import users,account_management,failure,Change,3001,P3,schema
+fv,Failed to send verification email,account_management,failure,Change,3001,P3,schema
+fvr,Failed to proces verification email request,account_management,failure,Change,3001,P3,schema
+gd_auth_email_verification,Email verification completed successfully,mfa,success,Authentication,3002,P3,schema
+gd_auth_failed,"Multi-factor authentication failed. This could happen due to a wrong code entered for SMS/Voice/Email/TOTP factors, or a system failure.",mfa,failure,Authentication,3002,P2,schema
+gd_auth_rejected,User rejected a multi-factor authentication request via push-notification,mfa,failure,Authentication,3002,P1,schema
+gd_auth_succeed,Multi-factor authentication success.,mfa,success,Authentication,3002,P2,schema
+gd_email_settings_update,Email factor settings were updated,admin_change,success,Change,6003,P1,schema
+gd_enrollment_complete,A first time MFA user has successfully enrolled using one of the factors,mfa,success,Change,3001,P2,schema
+gd_otp_rate_limit_exceed,"A user, during enrollment or authentication, enters an incorrect code more than the maximum allowed number of times. Ex: A user enrolling in SMS enters the 6-digit code wrong more than 10 times in a row.",mfa,blocked,Authentication,3002,P1,schema
+gd_phone_settings_update,Phone (SMS) factor settings were updated,admin_change,success,Change,6003,P1,schema
+gd_recovery_failed,A user entered a wrong Recovery Code when attempting to authenticate,mfa,failure,Authentication,3002,P1,schema
+gd_recovery_succeed,Multi-factor recovery code succeeded authorization,mfa,success,Authentication,3002,P1,schema
+gd_send_email,MFA email sent successfully,mfa,success,,3002,P3,schema
+gd_send_email_verification,Verification email sent successfully,mfa,success,,3002,P3,schema
+gd_send_pn,Push notification for MFA sent successfully sent,mfa,success,,3002,P2,schema
+gd_send_pn_failure,Push notification for MFA failed,mfa,failure,,3002,P3,schema
+gd_send_sms,SMS for MFA successfully sent.,mfa,success,,3002,P2,schema
+gd_send_sms_failure,SMS for MFA failed,mfa,failure,,3002,P3,schema
+gd_send_voice,Voice call for MFA succeeded,mfa,success,,3002,P2,schema
+gd_send_voice_failure,Voice call for MFA failed,mfa,failure,,3002,P3,schema
+gd_start_auth,Second factor authentication event started for MFA.,mfa,info,,3002,P3,schema
+gd_start_enroll,Multi-factor authentication enroll has started.,mfa,info,Change,3001,P3,schema
+gd_start_enroll_failed,Multi-factor authentication enroll has failed,mfa,failure,Change,3001,P3,schema
+gd_tenant_update,Multi-factor tenant settings updated,admin_change,success,Change,6003,P1,schema
+gd_unenroll,Device used for second factor authentication has been unenrolled,mfa,success,Change,3001,P1,schema
+gd_update_device_account,Device used for second factor authentication has been updated.,mfa,success,Change,3001,P3,schema
+gd_webauthn_challenge_failed,WebAuthn browser failure,mfa,failure,Authentication,3002,P3,schema
+gd_webauthn_enrollment_failed,WebAuthn browser Enrollement Failure,mfa,failure,Change,3001,P3,schema
+idjag_exchange_failed,Failed Exchange of Identity Assertion Authorization Grant JWT for Access Token,token_exchange,failure,Authentication,3002,P3,schema
+idjag_exchange_succeeded,Successful Exchange of Identity Assertion Authorization Grant JWT for Access Token,token_exchange,success,Authentication,3002,P3,schema
+jwt_bearer_exchange_failed,Failed Exchange of JWT Bearer Assertion for Access Token,token_exchange,failure,Authentication,3002,P3,schema
+kms_key_management_failure,Failed KMS API operation,admin_change,failure,Change,6003,P1,schema
+kms_key_management_success,Successful KMS API operation,admin_change,success,Change,6003,P3,schema
+kms_key_state_changed,KMS key state change,admin_change,info,Change,6003,P1,schema
+limit_delegation,A user is temporarily prevented from logging in because of too many delegation requests,attack_protection,blocked,Authentication,3002,P3,schema
+limit_mu,"An IP address is blocked because it attempted too many failed logins without a successful login. Or an IP address is blocked because it attempted too many sign-ups, whether successful or failed.",attack_protection,blocked,Authentication,3002,P1,schema
+limit_phone,A user is temporarily prevented from sending more SMS messages or voice calls because they reached the maximum allowed in a given time period,attack_protection,blocked,Authentication,3002,P1,schema
+limit_signup_otp,"A signup verification code was not sent because the identifier's send budget was exceeded. The budget is scoped to the tenant, identifier and connection, independently of the IP address.",attack_protection,blocked,Authentication,3002,P3,schema
+limit_sul,A user is temporarily prevented from logging in because they reached the maximum logins per time period from the same IP address,attack_protection,blocked,Authentication,3002,P1,schema
+limit_wc,An IP address is blocked because it reached the maximum failed login attempts into a single account.,attack_protection,blocked,Authentication,3002,P1,schema
+mfar,"A user has been prompted for multi-factor authentication (MFA). When using Adaptive MFA, Auth0 includes details about the risk assessment",authentication,info,Authentication,3002,P2,schema
+mgmt_api_read,Successful GET request on the management API. This event will only be emitted if a secret is returned.,admin_change,success,Change,6003,P1,schema
+my_account_authentication_method_failed,Failed authentication method operation in My Account API,account_management,failure,Change,3001,P3,schema
+my_account_authentication_method_succeeded,Successful authentication method operation in My Account API,account_management,success,Change,3001,P2,schema
+oidc_backchannel_logout_failed,Failed OIDC Back-Channel Logout request,authentication,failure,Authentication,3002,P3,schema
+oidc_backchannel_logout_succeeded,Successful OIDC Back-Channel Logout request,authentication,success,Authentication,3002,P3,schema
+organization_access_denied,Organization Access Denied A login or token request was blocked because the organization is not allowed to use the application.,authentication,blocked,Authentication,3002,P1,schema
+organization_member_added,Organization Member Added Operation,account_management,success,Change,3001,P3,schema
+passkey_challenge_failed,A native passkey challenge failed,authentication,failure,Authentication,3002,P3,schema
+passkey_challenge_started,A native passkey challenge was successfully initiated,authentication,info,Authentication,3002,P3,schema
+pla,Generated before a login and helps in monitoring the behavior of bot detection without having to enable it.,authentication,info,Authentication,3002,P2,schema
+pwd_leak,Someone behind the IP address ip attempted to login with a leaked password,attack_protection,blocked,Authentication,3002,P1,schema
+reset_pwd_leak,Someone behind the IP address ip attempted to reset with a leaked password,attack_protection,blocked,Authentication,3002,P1,schema
+resource_cleanup,Emitted when resources exceeding defined limits were removed. Normally related to refresh tokens,system,info,,0,P3,schema
+rich_consents_access_error,Error fetching a Rich Consent record,system,failure,,0,P3,schema
+s,Successful Login,authentication,success,Authentication,3002,P2,schema
+sapi,"Successful API Operation Only emitted by the Management API on POST, DELETE, PATCH, and PUT",admin_change,success,Change,6003,P1,schema
+sce,Successful Change Email,account_management,success,Change,3001,P2,schema
+scoa,Successful Cross-Origin Authentication,authentication,success,Authentication,3002,P3,schema
+scp,Successful Change Password,account_management,success,Change,3001,P2,schema
+scpn,Successful Change Phone Number,account_management,success,Change,3001,P2,schema
+scpr,Successful Change Password Request,account_management,success,Change,3001,P2,schema
+scu,Successful Change Username,account_management,success,Change,3001,P2,schema
+scv,Successful Credential Validation.,authentication,success,Authentication,3002,P3,schema
+sd,Successful Delegation,authentication,success,Authentication,3002,P3,schema
+sdel,Successful Delegated Login,authentication,success,Authentication,3002,P3,schema
+sdeleacft,Successful Exchange of Delegated Authorization Code for Access Token,token_exchange,success,Authentication,3002,P3,schema
+sdelsa,Successful Delegated Silent Authentication,authentication,success,Authentication,3002,P3,schema
+sdu,Successful User Deletion,account_management,success,Change,3001,P1,schema
+seacft,Successful Exchange of Authorization Code for Access Token,token_exchange,success,Authentication,3002,P3,schema
+seccft,Successful Exchange of Access Token for a Client Credentials Grant,token_exchange,success,Authentication,3002,P2,schema
+secte,Successful Exchange via Custom Token Exchange,token_exchange,success,Authentication,3002,P3,schema
+sede,Successful Exchange of Device Code for Access Token,token_exchange,success,Authentication,3002,P3,schema
+sens,Successful Exchange - Native Social Login,authentication,success,Authentication,3002,P3,schema
+seoobft,Successful Exchange of Password and OOB Challenge for Access Token,token_exchange,success,Authentication,3002,P3,schema
+seotpft,Successful Exchange of Password and OTP Challenge for Access Token,token_exchange,success,Authentication,3002,P3,schema
+sepft,Successful Exchange of Password for Access Token,token_exchange,success,Authentication,3002,P2,schema
+sepkoobft,Successful Exchange of Passkey and OOB Challenge for Access Token,token_exchange,success,Authentication,3002,P3,schema
+sepkotpft,Successful Exchange of Passkey and OTP Challenge for Access Token,token_exchange,success,Authentication,3002,P3,schema
+sepkrcft,Successful Exchange of Passkey and MFA Recovery Code for Access Token,token_exchange,success,Authentication,3002,P3,schema
+sercft,Successful Exchange of Password and MFA Recovery Codeode for Access Token,token_exchange,success,Authentication,3002,P3,schema
+sertft,Successful Exchange of Refresh Token for Access Token,token_exchange,success,Authentication,3002,P2,schema
+seta,Successful token exchange at Token Vault,token_exchange,success,Authentication,3002,P3,schema
+si,Successfully accepted a user invitation,account_management,success,Change,3001,P2,schema
+signup_pwd_leak,Someone behind the IP address ip attempted to signup with a leaked password,attack_protection,blocked,Authentication,3002,P1,schema
+slo,Successful Logout,authentication,success,Authentication,3002,P3,schema
+srrt,Successfully revoked a refresh token,token_exchange,success,Authentication,3002,P3,schema
+ss,Successful Signup,authentication,success,Authentication,3002,P2,schema
+ss_sso_failure,Failed Self-Service Single Sign-On Operation Only emitted by snake-server,admin_change,failure,Change,6003,P3,schema
+ss_sso_info,Information from a Self-Service Single Sign-On Operation Only emitted by snake-server,admin_change,info,Change,6003,P3,schema
+ss_sso_success,Successful Self-Service Single Sign-On Operation Only emitted by snake-server,admin_change,success,Change,6003,P1,schema
+ssa,Successful Silent Auth,authentication,success,Authentication,3002,P2,schema
+sscim,Successful SCIM Operation,account_management,success,Change,3001,P3,schema
+success_on_behalf_of_token_exchange,Successful Exchange via On-Behalf-Of Token Exchange,token_exchange,success,Authentication,3002,P3,schema
+sui,Successful Users Import,account_management,success,Change,3001,P2,schema
+sv,Successfully consumed email verification link,account_management,success,Change,3001,P3,schema
+svr,Successfully called verification email endpoint. Verification email has been queued for sending.,account_management,success,Change,3001,P3,schema
+ublkdu,User block setup by anomaly detection has been released,account_management,success,Change,3001,P1,schema
+universal_logout_failed,Failed Universal Logout request,authentication,failure,Authentication,3002,P3,schema
+universal_logout_succeeded,Successful Universal Logout request,authentication,success,Authentication,3002,P3,schema
+w,A warning has happened during a login flow,authentication,warning,Authentication,3002,P2,schema
+wn,Warning Notification,system,warning,,0,P3,schema
+wum,A warning has happened during user management related tasks,account_management,warning,Change,3001,P3,schema
+fapi,Failed Management API operation,admin_change,failure,Change,6003,P1,docs_only
+fc,Failed connector login,authentication,failure,Authentication,3002,P3,docs_only
+coff,AD/LDAP connector offline,system,info,,0,P3,docs_only
+con,AD/LDAP connector online,system,info,,0,P3,docs_only
+admin_update_launch,Auth0 update launched,system,info,,0,P3,docs_only
+sys_os_update_start,Auth0 OS update started,system,info,,0,P3,docs_only
+sys_os_update_end,Auth0 OS update ended,system,info,,0,P3,docs_only
+sys_update_start,Auth0 update started,system,info,,0,P3,docs_only
+sys_update_end,Auth0 update ended,system,info,,0,P3,docs_only

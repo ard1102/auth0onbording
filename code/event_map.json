@@ -1,0 +1,1802 @@
+{
+ "acls_summary": {
+  "event_code": "acls_summary",
+  "event_name": "Shows the summary of the network ACLs matches for a period of time",
+  "event_category": "attack_protection",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "actions_execution_failed": {
+  "event_code": "actions_execution_failed",
+  "event_name": "Execution of an Action failed",
+  "event_category": "system",
+  "action": "failure",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "acul_sdk_notice": {
+  "event_code": "acul_sdk_notice",
+  "event_name": "ACUL SDK Notification",
+  "event_category": "system",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "api_limit": {
+  "event_code": "api_limit",
+  "event_name": "The maximum number of requests to the Authentication or Management APIs in given time was reached",
+  "event_category": "attack_protection",
+  "action": "blocked",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "api_limit_warning": {
+  "event_code": "api_limit_warning",
+  "event_name": "The limit of requests to the Authentication or Management APIs in given time is about to be reached",
+  "event_category": "attack_protection",
+  "action": "warning",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "appi": {
+  "event_code": "appi",
+  "event_name": "API Peak Performance Rate is initiated",
+  "event_category": "system",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "ciba_exchange_failed": {
+  "event_code": "ciba_exchange_failed",
+  "event_name": "Failed CIBA Exchange",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "ciba_exchange_succeeded": {
+  "event_code": "ciba_exchange_succeeded",
+  "event_name": "Successful CIBA Exchange",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "ciba_start_failed": {
+  "event_code": "ciba_start_failed",
+  "event_name": "Failed CIBA Start",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "ciba_start_succeeded": {
+  "event_code": "ciba_start_succeeded",
+  "event_name": "Successful CIBA Start",
+  "event_category": "authentication",
+  "action": "info",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "cls": {
+  "event_code": "cls",
+  "event_name": "Passwordless Login Code/Link Sent",
+  "event_category": "authentication",
+  "action": "info",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "connected_accounts_connection_failed": {
+  "event_code": "connected_accounts_connection_failed",
+  "event_name": "User failed to connect a third-party account",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "connected_accounts_connection_succeeded": {
+  "event_code": "connected_accounts_connection_succeeded",
+  "event_name": "User successfully connected a third-party account",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "connected_accounts_delete_failed": {
+  "event_code": "connected_accounts_delete_failed",
+  "event_name": "User failed to delete a connected third-party account",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "connected_accounts_delete_succeeded": {
+  "event_code": "connected_accounts_delete_succeeded",
+  "event_name": "User successfully deleted a connected third-party account",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "cs": {
+  "event_code": "cs",
+  "event_name": "Passwordless Login Code Sent",
+  "event_category": "authentication",
+  "action": "info",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "custom_domain_verification_failed": {
+  "event_code": "custom_domain_verification_failed",
+  "event_name": "Failed to Verify the Custom Domain",
+  "event_category": "admin_change",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "depnote": {
+  "event_code": "depnote",
+  "event_name": "Deprecation Notice",
+  "event_category": "system",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "directory_sync_completed": {
+  "event_code": "directory_sync_completed",
+  "event_name": "Directory synchronization has completed",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "directory_sync_failed": {
+  "event_code": "directory_sync_failed",
+  "event_name": "Directory synchronization has failed",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "directory_sync_started": {
+  "event_code": "directory_sync_started",
+  "event_name": "Directory synchronization has started",
+  "event_category": "account_management",
+  "action": "info",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "f": {
+  "event_code": "f",
+  "event_name": "Failed Login This is only emitted if the error is not covered by the `fp` or `fu` log types",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "failed_on_behalf_of_token_exchange": {
+  "event_code": "failed_on_behalf_of_token_exchange",
+  "event_name": "Failed Exchange via On-Behalf-Of Token Exchange",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fce": {
+  "event_code": "fce",
+  "event_name": "Failed to change user email",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fco": {
+  "event_code": "fco",
+  "event_name": "Failed due to CORS. Is the origin in the Allowed Origins list for the specified application?",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "fcoa": {
+  "event_code": "fcoa",
+  "event_name": "Failed Cross-Origin Authentication",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "fcp": {
+  "event_code": "fcp",
+  "event_name": "Failed Change Password",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "fcph": {
+  "event_code": "fcph",
+  "event_name": "Failed Post Change Password Hook",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fcpn": {
+  "event_code": "fcpn",
+  "event_name": "Failed Change Phone Number",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fcpr": {
+  "event_code": "fcpr",
+  "event_name": "Failed Change Password Request",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fcpro": {
+  "event_code": "fcpro",
+  "event_name": "Failed to provision a AD/LDAP connector",
+  "event_category": "admin_change",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "fcu": {
+  "event_code": "fcu",
+  "event_name": "Failed to change username",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fd": {
+  "event_code": "fd",
+  "event_name": "Failed to generate delegation token",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fdeac": {
+  "event_code": "fdeac",
+  "event_name": "Failed Device Confirmation - Device Activation Failure",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fdeaz": {
+  "event_code": "fdeaz",
+  "event_name": "Failed Device Confirmation - Request Failure",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fdecc": {
+  "event_code": "fdecc",
+  "event_name": "Failed Device Confirmation - User Canceled",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fdeleacft": {
+  "event_code": "fdeleacft",
+  "event_name": "Failed to Exchange Delegated Authorization Code for Access Token",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fdelsa": {
+  "event_code": "fdelsa",
+  "event_name": "Failed Delegated Silent Authentication",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fdu": {
+  "event_code": "fdu",
+  "event_name": "Failed User Deletion",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "feacft": {
+  "event_code": "feacft",
+  "event_name": "Failed to Exchange Authorization Code for Access Token",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "feccft": {
+  "event_code": "feccft",
+  "event_name": "Failed exchange of Access Token for a Client Credentials Grant",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "fecte": {
+  "event_code": "fecte",
+  "event_name": "Failed Exchange via Custom Token Exchange",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fede": {
+  "event_code": "fede",
+  "event_name": "Failed to exchange Device Code for Access Token",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "federated_logout_failed": {
+  "event_code": "federated_logout_failed",
+  "event_name": "Failed to logout of the upstream Identity Provider",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fens": {
+  "event_code": "fens",
+  "event_name": "Failed exchange for Native Social Login",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "feoobft": {
+  "event_code": "feoobft",
+  "event_name": "Failed exchange of Password and OOB Challenge for Access Token",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "feotpft": {
+  "event_code": "feotpft",
+  "event_name": "Failed exchange of Password and OTP Challenge for Access Token",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fepft": {
+  "event_code": "fepft",
+  "event_name": "Failed exchange of Password for Access Token",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "fepotpft": {
+  "event_code": "fepotpft",
+  "event_name": "Failed exchange of Passwordless OTP for Access Token",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fercft": {
+  "event_code": "fercft",
+  "event_name": "Failed Exchange of Password and MFA Recovery Code for Access Token",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "ferrt": {
+  "event_code": "ferrt",
+  "event_name": "Failed Exchange of Rotating Refresh Token. This could occur when reuse is detected.",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "fertft": {
+  "event_code": "fertft",
+  "event_name": "Failed Exchange of Refresh Token for Access Token. This could occur if the refresh token is revoked or expired.",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "feta": {
+  "event_code": "feta",
+  "event_name": "Failed token exchange at Token Vault",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fi": {
+  "event_code": "fi",
+  "event_name": "Failed to accept a user invitation. This could happen if the user accepts an invitation using a different email address than provided in the invitation, or due to a system failure while provisioning the invitation.",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "flo": {
+  "event_code": "flo",
+  "event_name": "Failed Logout",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "flows_execution_completed": {
+  "event_code": "flows_execution_completed",
+  "event_name": "Flows Execution Completed",
+  "event_category": "system",
+  "action": "success",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "flows_execution_failed": {
+  "event_code": "flows_execution_failed",
+  "event_name": "Flows Execution Failed",
+  "event_category": "system",
+  "action": "failure",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fn": {
+  "event_code": "fn",
+  "event_name": "Failed Notification",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "forms_submission_failed": {
+  "event_code": "forms_submission_failed",
+  "event_name": "Forms Submission Failed",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "forms_submission_succeeded": {
+  "event_code": "forms_submission_succeeded",
+  "event_name": "Forms Submission Succeeded",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fp": {
+  "event_code": "fp",
+  "event_name": "Failed login due to invalid password",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "fpar": {
+  "event_code": "fpar",
+  "event_name": "Failed Push Authorization Request",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fpurh": {
+  "event_code": "fpurh",
+  "event_name": "Failed Post User Registration Hook",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fs": {
+  "event_code": "fs",
+  "event_name": "Failed Signup",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "fsa": {
+  "event_code": "fsa",
+  "event_name": "Failed Silent Auth",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "fscim": {
+  "event_code": "fscim",
+  "event_name": "Failed SCIM Operation",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fu": {
+  "event_code": "fu",
+  "event_name": "Failed login due to invalid username",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "fui": {
+  "event_code": "fui",
+  "event_name": "Failed to import users",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fv": {
+  "event_code": "fv",
+  "event_name": "Failed to send verification email",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fvr": {
+  "event_code": "fvr",
+  "event_name": "Failed to proces verification email request",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_auth_email_verification": {
+  "event_code": "gd_auth_email_verification",
+  "event_name": "Email verification completed successfully",
+  "event_category": "mfa",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_auth_failed": {
+  "event_code": "gd_auth_failed",
+  "event_name": "Multi-factor authentication failed. This could happen due to a wrong code entered for SMS/Voice/Email/TOTP factors, or a system failure.",
+  "event_category": "mfa",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "gd_auth_rejected": {
+  "event_code": "gd_auth_rejected",
+  "event_name": "User rejected a multi-factor authentication request via push-notification",
+  "event_category": "mfa",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "gd_auth_succeed": {
+  "event_code": "gd_auth_succeed",
+  "event_name": "Multi-factor authentication success.",
+  "event_category": "mfa",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "gd_email_settings_update": {
+  "event_code": "gd_email_settings_update",
+  "event_name": "Email factor settings were updated",
+  "event_category": "admin_change",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "gd_enrollment_complete": {
+  "event_code": "gd_enrollment_complete",
+  "event_name": "A first time MFA user has successfully enrolled using one of the factors",
+  "event_category": "mfa",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "gd_otp_rate_limit_exceed": {
+  "event_code": "gd_otp_rate_limit_exceed",
+  "event_name": "A user, during enrollment or authentication, enters an incorrect code more than the maximum allowed number of times. Ex: A user enrolling in SMS enters the 6-digit code wrong more than 10 times in a row.",
+  "event_category": "mfa",
+  "action": "blocked",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "gd_phone_settings_update": {
+  "event_code": "gd_phone_settings_update",
+  "event_name": "Phone (SMS) factor settings were updated",
+  "event_category": "admin_change",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "gd_recovery_failed": {
+  "event_code": "gd_recovery_failed",
+  "event_name": "A user entered a wrong Recovery Code when attempting to authenticate",
+  "event_category": "mfa",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "gd_recovery_succeed": {
+  "event_code": "gd_recovery_succeed",
+  "event_name": "Multi-factor recovery code succeeded authorization",
+  "event_category": "mfa",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "gd_send_email": {
+  "event_code": "gd_send_email",
+  "event_name": "MFA email sent successfully",
+  "event_category": "mfa",
+  "action": "success",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_send_email_verification": {
+  "event_code": "gd_send_email_verification",
+  "event_name": "Verification email sent successfully",
+  "event_category": "mfa",
+  "action": "success",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_send_pn": {
+  "event_code": "gd_send_pn",
+  "event_name": "Push notification for MFA sent successfully sent",
+  "event_category": "mfa",
+  "action": "success",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "gd_send_pn_failure": {
+  "event_code": "gd_send_pn_failure",
+  "event_name": "Push notification for MFA failed",
+  "event_category": "mfa",
+  "action": "failure",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_send_sms": {
+  "event_code": "gd_send_sms",
+  "event_name": "SMS for MFA successfully sent.",
+  "event_category": "mfa",
+  "action": "success",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "gd_send_sms_failure": {
+  "event_code": "gd_send_sms_failure",
+  "event_name": "SMS for MFA failed",
+  "event_category": "mfa",
+  "action": "failure",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_send_voice": {
+  "event_code": "gd_send_voice",
+  "event_name": "Voice call for MFA succeeded",
+  "event_category": "mfa",
+  "action": "success",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "gd_send_voice_failure": {
+  "event_code": "gd_send_voice_failure",
+  "event_name": "Voice call for MFA failed",
+  "event_category": "mfa",
+  "action": "failure",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_start_auth": {
+  "event_code": "gd_start_auth",
+  "event_name": "Second factor authentication event started for MFA.",
+  "event_category": "mfa",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_start_enroll": {
+  "event_code": "gd_start_enroll",
+  "event_name": "Multi-factor authentication enroll has started.",
+  "event_category": "mfa",
+  "action": "info",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_start_enroll_failed": {
+  "event_code": "gd_start_enroll_failed",
+  "event_name": "Multi-factor authentication enroll has failed",
+  "event_category": "mfa",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_tenant_update": {
+  "event_code": "gd_tenant_update",
+  "event_name": "Multi-factor tenant settings updated",
+  "event_category": "admin_change",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "gd_unenroll": {
+  "event_code": "gd_unenroll",
+  "event_name": "Device used for second factor authentication has been unenrolled",
+  "event_category": "mfa",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "gd_update_device_account": {
+  "event_code": "gd_update_device_account",
+  "event_name": "Device used for second factor authentication has been updated.",
+  "event_category": "mfa",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_webauthn_challenge_failed": {
+  "event_code": "gd_webauthn_challenge_failed",
+  "event_name": "WebAuthn browser failure",
+  "event_category": "mfa",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "gd_webauthn_enrollment_failed": {
+  "event_code": "gd_webauthn_enrollment_failed",
+  "event_name": "WebAuthn browser Enrollement Failure",
+  "event_category": "mfa",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "idjag_exchange_failed": {
+  "event_code": "idjag_exchange_failed",
+  "event_name": "Failed Exchange of Identity Assertion Authorization Grant JWT for Access Token",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "idjag_exchange_succeeded": {
+  "event_code": "idjag_exchange_succeeded",
+  "event_name": "Successful Exchange of Identity Assertion Authorization Grant JWT for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "jwt_bearer_exchange_failed": {
+  "event_code": "jwt_bearer_exchange_failed",
+  "event_name": "Failed Exchange of JWT Bearer Assertion for Access Token",
+  "event_category": "token_exchange",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "kms_key_management_failure": {
+  "event_code": "kms_key_management_failure",
+  "event_name": "Failed KMS API operation",
+  "event_category": "admin_change",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "kms_key_management_success": {
+  "event_code": "kms_key_management_success",
+  "event_name": "Successful KMS API operation",
+  "event_category": "admin_change",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "kms_key_state_changed": {
+  "event_code": "kms_key_state_changed",
+  "event_name": "KMS key state change",
+  "event_category": "admin_change",
+  "action": "info",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "limit_delegation": {
+  "event_code": "limit_delegation",
+  "event_name": "A user is temporarily prevented from logging in because of too many delegation requests",
+  "event_category": "attack_protection",
+  "action": "blocked",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "limit_mu": {
+  "event_code": "limit_mu",
+  "event_name": "An IP address is blocked because it attempted too many failed logins without a successful login. Or an IP address is blocked because it attempted too many sign-ups, whether successful or failed.",
+  "event_category": "attack_protection",
+  "action": "blocked",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "limit_phone": {
+  "event_code": "limit_phone",
+  "event_name": "A user is temporarily prevented from sending more SMS messages or voice calls because they reached the maximum allowed in a given time period",
+  "event_category": "attack_protection",
+  "action": "blocked",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "limit_signup_otp": {
+  "event_code": "limit_signup_otp",
+  "event_name": "A signup verification code was not sent because the identifier's send budget was exceeded. The budget is scoped to the tenant, identifier and connection, independently of the IP address.",
+  "event_category": "attack_protection",
+  "action": "blocked",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "limit_sul": {
+  "event_code": "limit_sul",
+  "event_name": "A user is temporarily prevented from logging in because they reached the maximum logins per time period from the same IP address",
+  "event_category": "attack_protection",
+  "action": "blocked",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "limit_wc": {
+  "event_code": "limit_wc",
+  "event_name": "An IP address is blocked because it reached the maximum failed login attempts into a single account.",
+  "event_category": "attack_protection",
+  "action": "blocked",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "mfar": {
+  "event_code": "mfar",
+  "event_name": "A user has been prompted for multi-factor authentication (MFA). When using Adaptive MFA, Auth0 includes details about the risk assessment",
+  "event_category": "authentication",
+  "action": "info",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "mgmt_api_read": {
+  "event_code": "mgmt_api_read",
+  "event_name": "Successful GET request on the management API. This event will only be emitted if a secret is returned.",
+  "event_category": "admin_change",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "my_account_authentication_method_failed": {
+  "event_code": "my_account_authentication_method_failed",
+  "event_name": "Failed authentication method operation in My Account API",
+  "event_category": "account_management",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "my_account_authentication_method_succeeded": {
+  "event_code": "my_account_authentication_method_succeeded",
+  "event_name": "Successful authentication method operation in My Account API",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "oidc_backchannel_logout_failed": {
+  "event_code": "oidc_backchannel_logout_failed",
+  "event_name": "Failed OIDC Back-Channel Logout request",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "oidc_backchannel_logout_succeeded": {
+  "event_code": "oidc_backchannel_logout_succeeded",
+  "event_name": "Successful OIDC Back-Channel Logout request",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "organization_access_denied": {
+  "event_code": "organization_access_denied",
+  "event_name": "Organization Access Denied A login or token request was blocked because the organization is not allowed to use the application.",
+  "event_category": "authentication",
+  "action": "blocked",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "organization_member_added": {
+  "event_code": "organization_member_added",
+  "event_name": "Organization Member Added Operation",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "passkey_challenge_failed": {
+  "event_code": "passkey_challenge_failed",
+  "event_name": "A native passkey challenge failed",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "passkey_challenge_started": {
+  "event_code": "passkey_challenge_started",
+  "event_name": "A native passkey challenge was successfully initiated",
+  "event_category": "authentication",
+  "action": "info",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "pla": {
+  "event_code": "pla",
+  "event_name": "Generated before a login and helps in monitoring the behavior of bot detection without having to enable it.",
+  "event_category": "authentication",
+  "action": "info",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "pwd_leak": {
+  "event_code": "pwd_leak",
+  "event_name": "Someone behind the IP address ip attempted to login with a leaked password",
+  "event_category": "attack_protection",
+  "action": "blocked",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "reset_pwd_leak": {
+  "event_code": "reset_pwd_leak",
+  "event_name": "Someone behind the IP address ip attempted to reset with a leaked password",
+  "event_category": "attack_protection",
+  "action": "blocked",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "resource_cleanup": {
+  "event_code": "resource_cleanup",
+  "event_name": "Emitted when resources exceeding defined limits were removed. Normally related to refresh tokens",
+  "event_category": "system",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "rich_consents_access_error": {
+  "event_code": "rich_consents_access_error",
+  "event_name": "Error fetching a Rich Consent record",
+  "event_category": "system",
+  "action": "failure",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "s": {
+  "event_code": "s",
+  "event_name": "Successful Login",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "sapi": {
+  "event_code": "sapi",
+  "event_name": "Successful API Operation Only emitted by the Management API on POST, DELETE, PATCH, and PUT",
+  "event_category": "admin_change",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "sce": {
+  "event_code": "sce",
+  "event_name": "Successful Change Email",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "scoa": {
+  "event_code": "scoa",
+  "event_name": "Successful Cross-Origin Authentication",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "scp": {
+  "event_code": "scp",
+  "event_name": "Successful Change Password",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "scpn": {
+  "event_code": "scpn",
+  "event_name": "Successful Change Phone Number",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "scpr": {
+  "event_code": "scpr",
+  "event_name": "Successful Change Password Request",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "scu": {
+  "event_code": "scu",
+  "event_name": "Successful Change Username",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "scv": {
+  "event_code": "scv",
+  "event_name": "Successful Credential Validation.",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sd": {
+  "event_code": "sd",
+  "event_name": "Successful Delegation",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sdel": {
+  "event_code": "sdel",
+  "event_name": "Successful Delegated Login",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sdeleacft": {
+  "event_code": "sdeleacft",
+  "event_name": "Successful Exchange of Delegated Authorization Code for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sdelsa": {
+  "event_code": "sdelsa",
+  "event_name": "Successful Delegated Silent Authentication",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sdu": {
+  "event_code": "sdu",
+  "event_name": "Successful User Deletion",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "seacft": {
+  "event_code": "seacft",
+  "event_name": "Successful Exchange of Authorization Code for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "seccft": {
+  "event_code": "seccft",
+  "event_name": "Successful Exchange of Access Token for a Client Credentials Grant",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "secte": {
+  "event_code": "secte",
+  "event_name": "Successful Exchange via Custom Token Exchange",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sede": {
+  "event_code": "sede",
+  "event_name": "Successful Exchange of Device Code for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sens": {
+  "event_code": "sens",
+  "event_name": "Successful Exchange - Native Social Login",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "seoobft": {
+  "event_code": "seoobft",
+  "event_name": "Successful Exchange of Password and OOB Challenge for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "seotpft": {
+  "event_code": "seotpft",
+  "event_name": "Successful Exchange of Password and OTP Challenge for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sepft": {
+  "event_code": "sepft",
+  "event_name": "Successful Exchange of Password for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "sepkoobft": {
+  "event_code": "sepkoobft",
+  "event_name": "Successful Exchange of Passkey and OOB Challenge for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sepkotpft": {
+  "event_code": "sepkotpft",
+  "event_name": "Successful Exchange of Passkey and OTP Challenge for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sepkrcft": {
+  "event_code": "sepkrcft",
+  "event_name": "Successful Exchange of Passkey and MFA Recovery Code for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sercft": {
+  "event_code": "sercft",
+  "event_name": "Successful Exchange of Password and MFA Recovery Codeode for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sertft": {
+  "event_code": "sertft",
+  "event_name": "Successful Exchange of Refresh Token for Access Token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "seta": {
+  "event_code": "seta",
+  "event_name": "Successful token exchange at Token Vault",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "si": {
+  "event_code": "si",
+  "event_name": "Successfully accepted a user invitation",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "signup_pwd_leak": {
+  "event_code": "signup_pwd_leak",
+  "event_name": "Someone behind the IP address ip attempted to signup with a leaked password",
+  "event_category": "attack_protection",
+  "action": "blocked",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "slo": {
+  "event_code": "slo",
+  "event_name": "Successful Logout",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "srrt": {
+  "event_code": "srrt",
+  "event_name": "Successfully revoked a refresh token",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "ss": {
+  "event_code": "ss",
+  "event_name": "Successful Signup",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "ss_sso_failure": {
+  "event_code": "ss_sso_failure",
+  "event_name": "Failed Self-Service Single Sign-On Operation Only emitted by snake-server",
+  "event_category": "admin_change",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "ss_sso_info": {
+  "event_code": "ss_sso_info",
+  "event_name": "Information from a Self-Service Single Sign-On Operation Only emitted by snake-server",
+  "event_category": "admin_change",
+  "action": "info",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "ss_sso_success": {
+  "event_code": "ss_sso_success",
+  "event_name": "Successful Self-Service Single Sign-On Operation Only emitted by snake-server",
+  "event_category": "admin_change",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "ssa": {
+  "event_code": "ssa",
+  "event_name": "Successful Silent Auth",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "sscim": {
+  "event_code": "sscim",
+  "event_name": "Successful SCIM Operation",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "success_on_behalf_of_token_exchange": {
+  "event_code": "success_on_behalf_of_token_exchange",
+  "event_name": "Successful Exchange via On-Behalf-Of Token Exchange",
+  "event_category": "token_exchange",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "sui": {
+  "event_code": "sui",
+  "event_name": "Successful Users Import",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "sv": {
+  "event_code": "sv",
+  "event_name": "Successfully consumed email verification link",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "svr": {
+  "event_code": "svr",
+  "event_name": "Successfully called verification email endpoint. Verification email has been queued for sending.",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "ublkdu": {
+  "event_code": "ublkdu",
+  "event_name": "User block setup by anomaly detection has been released",
+  "event_category": "account_management",
+  "action": "success",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P1",
+  "source": "schema"
+ },
+ "universal_logout_failed": {
+  "event_code": "universal_logout_failed",
+  "event_name": "Failed Universal Logout request",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "universal_logout_succeeded": {
+  "event_code": "universal_logout_succeeded",
+  "event_name": "Successful Universal Logout request",
+  "event_category": "authentication",
+  "action": "success",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "w": {
+  "event_code": "w",
+  "event_name": "A warning has happened during a login flow",
+  "event_category": "authentication",
+  "action": "warning",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P2",
+  "source": "schema"
+ },
+ "wn": {
+  "event_code": "wn",
+  "event_name": "Warning Notification",
+  "event_category": "system",
+  "action": "warning",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "wum": {
+  "event_code": "wum",
+  "event_name": "A warning has happened during user management related tasks",
+  "event_category": "account_management",
+  "action": "warning",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 3001,
+  "detection_priority": "P3",
+  "source": "schema"
+ },
+ "fapi": {
+  "event_code": "fapi",
+  "event_name": "Failed Management API operation",
+  "event_category": "admin_change",
+  "action": "failure",
+  "cim_datamodel": "Change",
+  "ocsf_class_uid": 6003,
+  "detection_priority": "P1",
+  "source": "docs_only"
+ },
+ "fc": {
+  "event_code": "fc",
+  "event_name": "Failed connector login",
+  "event_category": "authentication",
+  "action": "failure",
+  "cim_datamodel": "Authentication",
+  "ocsf_class_uid": 3002,
+  "detection_priority": "P3",
+  "source": "docs_only"
+ },
+ "coff": {
+  "event_code": "coff",
+  "event_name": "AD/LDAP connector offline",
+  "event_category": "system",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "docs_only"
+ },
+ "con": {
+  "event_code": "con",
+  "event_name": "AD/LDAP connector online",
+  "event_category": "system",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "docs_only"
+ },
+ "admin_update_launch": {
+  "event_code": "admin_update_launch",
+  "event_name": "Auth0 update launched",
+  "event_category": "system",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "docs_only"
+ },
+ "sys_os_update_start": {
+  "event_code": "sys_os_update_start",
+  "event_name": "Auth0 OS update started",
+  "event_category": "system",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "docs_only"
+ },
+ "sys_os_update_end": {
+  "event_code": "sys_os_update_end",
+  "event_name": "Auth0 OS update ended",
+  "event_category": "system",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "docs_only"
+ },
+ "sys_update_start": {
+  "event_code": "sys_update_start",
+  "event_name": "Auth0 update started",
+  "event_category": "system",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "docs_only"
+ },
+ "sys_update_end": {
+  "event_code": "sys_update_end",
+  "event_name": "Auth0 update ended",
+  "event_category": "system",
+  "action": "info",
+  "cim_datamodel": "",
+  "ocsf_class_uid": 0,
+  "detection_priority": "P3",
+  "source": "docs_only"
+ }
+}
