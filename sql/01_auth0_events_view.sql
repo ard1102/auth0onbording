@@ -44,6 +44,7 @@ SELECT
   c.event_name,
   coalesce(c.event_category, 'unknown')                                  AS event_category,
   coalesce(c.action, 'unknown')                                          AS outcome,
+  c.cim_datamodel,
   c.detection_priority,
   c.event_code IS NOT NULL                                               AS known_event_code,
   r.detail_data_description                                              AS description,
@@ -102,6 +103,7 @@ SELECT
 
   -- MFA and risk
   get_json_object(r.detail_data_details, '$.authenticator.type')         AS mfa_factor,
+  get_json_object(r.detail_data_details, '$.prompts[*].performed_amr')   AS auth_amr_raw,
   get_json_object(r.detail_data_details, '$.riskAssessment.confidence')  AS risk_confidence,
   get_json_object(r.detail_data_details, '$.riskAssessment.assessments.UntrustedIP.confidence')      AS risk_untrusted_ip,
   get_json_object(r.detail_data_details, '$.riskAssessment.assessments.NewDevice.confidence')        AS risk_new_device,
