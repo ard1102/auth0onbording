@@ -1,0 +1,269 @@
+{
+ "DQ-01": [
+  "environment_name",
+  "event_time",
+  "tenant_name"
+ ],
+ "DQ-02": [
+  "event_code",
+  "ingest_time",
+  "tenant_name"
+ ],
+ "DQ-03": [],
+ "DQ-04": [
+  "event_time",
+  "ingest_lag_sec"
+ ],
+ "DQ-05": [
+  "event_code",
+  "event_time",
+  "known_event_code"
+ ],
+ "DQ-06": [
+  "event_code",
+  "event_time"
+ ],
+ "DQ-07": [
+  "api_path",
+  "app_client_id",
+  "event_category",
+  "event_code",
+  "event_time",
+  "geo_country",
+  "src_ip",
+  "user_key"
+ ],
+ "DQ-08": [
+  "event_code"
+ ],
+ "DQ-09": [
+  "event_code"
+ ],
+ "DQ-10": [
+  "event_code",
+  "event_time",
+  "ingest_lag_sec",
+  "ingest_time"
+ ],
+ "DQ-11": [
+  "app_client_id",
+  "app_name",
+  "event_code",
+  "event_time",
+  "src_ip"
+ ],
+ "DQ-12": [
+  "event_code"
+ ],
+ "DQ-13": [
+  "accessed_secrets",
+  "actor_key",
+  "api_method",
+  "api_path",
+  "event_code",
+  "event_time",
+  "mfa_factor",
+  "risk_confidence",
+  "session_id"
+ ],
+ "DQ-14": [
+  "event_code",
+  "event_time",
+  "pii_leak"
+ ],
+ "TU-01": [
+  "app_name",
+  "event_code",
+  "event_time",
+  "geo_country",
+  "src_ip",
+  "user_key"
+ ],
+ "TU-02": [
+  "app_name",
+  "event_code",
+  "event_time",
+  "src_ip",
+  "user_key"
+ ],
+ "TU-03": [
+  "event_code",
+  "event_time",
+  "src_ip",
+  "user_key",
+  "user_masked"
+ ],
+ "TU-04": [
+  "event_code",
+  "event_time",
+  "src_ip",
+  "user_key",
+  "user_masked"
+ ],
+ "TU-05": [
+  "app_name",
+  "description",
+  "event_code",
+  "event_name",
+  "event_time",
+  "geo_country",
+  "src_ip",
+  "user_key",
+  "user_masked"
+ ],
+ "TU-06": [
+  "event_code",
+  "event_time",
+  "geo_country",
+  "geo_lat",
+  "geo_lon",
+  "src_ip",
+  "user_key",
+  "user_masked"
+ ],
+ "TU-07": [
+  "app_name",
+  "event_code",
+  "event_time",
+  "geo_country",
+  "src_ip",
+  "user_key",
+  "user_masked"
+ ],
+ "TU-08": [
+  "event_code",
+  "event_name",
+  "event_time",
+  "geo_country",
+  "log_id",
+  "src_ip",
+  "user_key",
+  "user_masked"
+ ],
+ "TU-09": [
+  "event_code",
+  "event_time",
+  "src_ip",
+  "user_key",
+  "user_masked"
+ ],
+ "TU-10": [
+  "event_code",
+  "event_time",
+  "mfa_factor",
+  "src_ip",
+  "user_key",
+  "user_masked"
+ ],
+ "TU-11": [
+  "actor_key",
+  "admin_auth_strategy",
+  "api_method",
+  "api_path",
+  "api_status",
+  "environment_name",
+  "event_code",
+  "event_time",
+  "src_ip",
+  "tenant_name"
+ ],
+ "TU-12": [
+  "actor_key",
+  "api_method",
+  "api_path",
+  "api_status",
+  "event_code",
+  "event_time",
+  "src_ip"
+ ],
+ "TU-13": [
+  "actor_key",
+  "api_path",
+  "event_code",
+  "event_time",
+  "geo_country",
+  "reason",
+  "src_ip"
+ ],
+ "TU-14": [
+  "accessed_secrets",
+  "actor_key",
+  "admin_auth_strategy",
+  "api_path",
+  "event_code",
+  "event_time",
+  "src_ip"
+ ],
+ "TU-15": [
+  "app_name",
+  "event_code",
+  "event_time",
+  "src_ip",
+  "user_key",
+  "user_masked"
+ ],
+ "TU-16": [
+  "app_client_id",
+  "app_name",
+  "event_code",
+  "event_time",
+  "ip_prefix",
+  "src_ip",
+  "user_agent",
+  "user_key"
+ ],
+ "TU-17": [
+  "event_code",
+  "event_time",
+  "src_ip",
+  "user_agent",
+  "user_key"
+ ],
+ "TU-18": [
+  "event_code",
+  "event_time",
+  "geo_country",
+  "ip_prefix"
+ ],
+ "TU-19": [
+  "app_client_id",
+  "app_name",
+  "event_code",
+  "event_time",
+  "geo_country",
+  "ip_prefix",
+  "src_ip"
+ ],
+ "TU-20": [
+  "app_client_id",
+  "app_name",
+  "event_code",
+  "event_time",
+  "src_ip"
+ ],
+ "TU-21": [
+  "app_name",
+  "event_code",
+  "event_time",
+  "geo_country",
+  "risk_confidence",
+  "risk_impossible_travel",
+  "risk_new_device",
+  "risk_untrusted_ip",
+  "src_ip",
+  "user_key",
+  "user_masked"
+ ],
+ "TU-22": [
+  "actor_key",
+  "app_name",
+  "description",
+  "detection_priority",
+  "event_code",
+  "event_name",
+  "event_time",
+  "src_ip",
+  "user_key",
+  "user_masked"
+ ]
+}

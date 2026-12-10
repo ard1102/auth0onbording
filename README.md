@@ -9,3 +9,5 @@
 - docs/day1_use_cases.md: what each check and use case does, plus the enrichment backlog
 - sql/30_auth0_soc_gold.sql: SOC gold table (one row per event, what Splunk receives)
 - docs/soc_schema.md: SOC schema field reference (source, tier, live or planned, why)
+
+- `Auth0_SOC_Field_Mapping_Tracker.xlsx`: field map (bronze to base to gold/Splunk), masking rules, derived-field SQL, use case coverage. Regenerate with `tools/tracker/build.py`.
