@@ -26,6 +26,7 @@ Everything here runs on Auth0 events alone, from the first day of ingestion. IP 
 | DQ-11 | Password grant source IPs | One IP carries most `sepft`/`fepft` for an app | `src_ip` is a backend, so IP-based rules need an allowlist |
 | DQ-12 | Catalog integrity | Duplicate code in the catalog | Double counts every joined row |
 | DQ-13 | Parse rates | Parsed field near 0% on a code with volume | A JSON path is wrong for this tenant |
+| DQ-14 | PII gate | A gold row was held back from Splunk because a text column still looks like an email, JWT or token | A redaction rule needs extending |
 
 ## Threat use cases
 

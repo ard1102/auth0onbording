@@ -14,10 +14,26 @@
 --        databricks secrets put-secret cdl-auth0 user_salt
 --      Grant READ on that scope ONLY to the owner of this materialized view.
 --      (salted SHA-256 lets usernames be correlated without exposing them)
---   3. Load code/auth0_event_catalog.csv as cdl.auth0.event_catalog
+--   3. The redact_pii() SQL function below is created in the same schema,
+--      grant EXECUTE on it to the owner of this materialized view.
+--   4. Load code/auth0_event_catalog.csv as cdl.auth0.event_catalog
 --      (columns: event_code, event_name, event_category, action,
 --       cim_datamodel, ocsf_class_uid, detection_priority, source)
 -- =====================================================================
+
+-- ---------------------------------------------------------------------
+-- PII redaction for free-text fields (description, error message, API path).
+-- Order matters: tokens first, then emails, then SSNs and phone numbers.
+-- ---------------------------------------------------------------------
+CREATE OR REPLACE FUNCTION cdl.auth0.redact_pii(txt STRING)
+RETURNS STRING
+RETURN regexp_replace(regexp_replace(regexp_replace(regexp_replace(regexp_replace(
+         txt,
+         'eyJ[A-Za-z0-9_-]{8,}\\.[A-Za-z0-9_-]{8,}\\.[A-Za-z0-9_-]{8,}', '[REDACTED_JWT]'),
+         '(?i)bearer\\s+[A-Za-z0-9._-]{16,}', 'Bearer [REDACTED_TOKEN]'),
+         '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}', '[REDACTED_EMAIL]'),
+         '\\b[0-9]{3}-[0-9]{2}-[0-9]{4}\\b', '[REDACTED_SSN]'),
+         '\\+[0-9][0-9 -]{7,16}[0-9]', '[REDACTED_PHONE]');
 
 CREATE OR REPLACE MATERIALIZED VIEW cdl.auth0.auth0_events_v
   SCHEDULE EVERY 15 MINUTES
@@ -47,11 +63,17 @@ SELECT
   c.cim_datamodel,
   c.detection_priority,
   c.event_code IS NOT NULL                                               AS known_event_code,
-  r.detail_data_description                                              AS description,
-  get_json_object(r.detail_data_details, '$.error.message')              AS error_message,
+  cdl.auth0.redact_pii(r.detail_data_description)                         AS description,
+  cdl.auth0.redact_pii(get_json_object(r.detail_data_details, '$.error.message')) AS error_message,
 
   -- Who
-  nullif(r.detail_data_user_id, '')                                      AS user_id,
+  -- user_id: enterprise connections can embed an email (samlp|conn|jane@corp.com),
+  -- keep the connection prefix, hash the rest
+  CASE WHEN r.detail_data_user_id LIKE '%@%'
+       THEN concat(regexp_extract(r.detail_data_user_id, '^(.*\\|)', 1),
+                   sha2(concat(secret('cdl-auth0', 'user_salt'), lower(r.detail_data_user_id)), 256))
+       ELSE nullif(r.detail_data_user_id, '')
+  END                                                                    AS user_id,
   CASE WHEN nullif(r.detail_data_user_name, '') IS NOT NULL
        THEN sha2(concat(secret('cdl-auth0', 'user_salt'), lower(trim(r.detail_data_user_name))), 256)
   END                                                                    AS user_hash,
@@ -65,7 +87,11 @@ SELECT
   coalesce(
     CASE WHEN nullif(r.detail_data_user_name, '') IS NOT NULL
          THEN sha2(concat(secret('cdl-auth0', 'user_salt'), lower(trim(r.detail_data_user_name))), 256) END,
-    nullif(r.detail_data_user_id, ''))                                   AS user_key,
+    CASE WHEN r.detail_data_user_id LIKE '%@%'
+         THEN concat(regexp_extract(r.detail_data_user_id, '^(.*\\|)', 1),
+                     sha2(concat(secret('cdl-auth0', 'user_salt'), lower(r.detail_data_user_id)), 256))
+         ELSE nullif(r.detail_data_user_id, '')
+    END)                                                                AS user_key,
   r.detail_data_connection                                               AS connection,
   r.detail_data_strategy                                                 AS strategy,
   r.detail_data_strategy_type                                            AS strategy_type,
@@ -111,12 +137,22 @@ SELECT
 
   -- Admin / Management API
   lower(get_json_object(r.detail_data_details, '$.request.method'))      AS api_method,
-  get_json_object(r.detail_data_details, '$.request.path')               AS api_path,
+  cdl.auth0.redact_pii(get_json_object(r.detail_data_details, '$.request.path')) AS api_path,
   CAST(get_json_object(r.detail_data_details, '$.response.statusCode') AS INT) AS api_status,
-  get_json_object(r.detail_data_details, '$.request.auth.user.user_id')  AS admin_actor_id,
+  CASE WHEN get_json_object(r.detail_data_details, '$.request.auth.user.user_id') LIKE '%@%'
+       THEN concat(regexp_extract(get_json_object(r.detail_data_details, '$.request.auth.user.user_id'), '^(.*\\|)', 1),
+                   sha2(concat(secret('cdl-auth0', 'user_salt'),
+                               lower(get_json_object(r.detail_data_details, '$.request.auth.user.user_id'))), 256))
+       ELSE get_json_object(r.detail_data_details, '$.request.auth.user.user_id')
+  END                                                                    AS admin_actor_id,
   get_json_object(r.detail_data_details, '$.request.auth.strategy')      AS admin_auth_strategy,
   CASE WHEN r.detail_data_type IN ('sapi', 'mgmt_api_read', 'fapi')
-       THEN coalesce(get_json_object(r.detail_data_details, '$.request.auth.user.user_id'),
+       THEN coalesce(CASE WHEN get_json_object(r.detail_data_details, '$.request.auth.user.user_id') LIKE '%@%'
+                            THEN concat(regexp_extract(get_json_object(r.detail_data_details, '$.request.auth.user.user_id'), '^(.*\\|)', 1),
+                                        sha2(concat(secret('cdl-auth0', 'user_salt'),
+                                                    lower(get_json_object(r.detail_data_details, '$.request.auth.user.user_id'))), 256))
+                            ELSE get_json_object(r.detail_data_details, '$.request.auth.user.user_id')
+                       END,
                      r.detail_data_client_id)
   END                                                                    AS actor_key,
   get_json_object(r.detail_data_details, '$.accessedSecrets')            AS accessed_secrets
@@ -128,8 +164,9 @@ WHERE r.rn = 1;
 -- Notes
 -- * Raw details, request/response bodies and _z_raw are intentionally NOT
 --   exposed. Query bronze directly only for forensics.
--- * user_id can contain an email for enterprise connections (for example
---   samlp|conn|user@corp). Detection outputs use user_key and user_masked.
+-- * user_id, admin_actor_id and actor_key: when they embed an email (enterprise
+--   connections, e.g. samlp|conn|user@corp) the part after the last | is hashed.
+-- * description, error_message and api_path go through redact_pii().
 -- * actor_key = admin user id, or the client id when the Management API was
 --   called with a machine-to-machine token.
 -- * Confirm the JSON paths against sample data with DQ-13 (parse rates).

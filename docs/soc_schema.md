@@ -28,7 +28,7 @@
 | `cim_action` | string | derived | C1 | live | CIM `action` (success/failure, created/modified/deleted/read) |
 | `auth_flow` | string | derived from code | C1 | live | interactive_login, password_grant, client_credentials, refresh_token, mfa… |
 | `severity` | string | catalog priority | C1 | live | Triage order (high / medium / low) |
-| `reason` | string | `details.error.message`, `detail_data_description` | C1 | live | Why it failed. Free text: may need scrubbing before Splunk |
+| `reason` | string | `details.error.message`, `detail_data_description` | C1 | live | Why it failed. Emails, phones, SSNs, JWTs and tokens are redacted |
 
 ## Who
 
@@ -37,7 +37,7 @@
 | `user_key` | string | salted hash of `detail_data_user_name`, else `detail_data_user_id` | C3 | live | One pivot per person across all events |
 | `user_masked` | string | `detail_data_user_name` | C3 | live | Readable hint (`j***@example.com`) without the raw value |
 | `user_domain` | string | `detail_data_user_name` | C3 | live | Corporate vs consumer accounts |
-| `user_id` | string | `detail_data_user_id` | C2 | live | Auth0 user ID. Can contain an email for enterprise connections |
+| `user_id` | string | `detail_data_user_id` | C2 | live | Auth0 user ID. If it embeds an email (enterprise connections), the part after the last `\|` is hashed |
 | `actor_type` | string | derived | C1 | live | user, admin or service (M2M) |
 | `actor_key` | string | `details.request.auth.user.user_id`, else `detail_data_client_id` | C2 | live | Who made an admin change (person or M2M client) |
 | `admin_actor_id` | string | `details.request.auth.user.user_id` | C2 | live | Human admin behind a change |
@@ -88,7 +88,7 @@
 | Field | Type | Bronze source | Tier | Status | Why |
 |---|---|---|---|---|---|
 | `api_method` | string | `details.request.method` | C1 | live | create / modify / delete / read |
-| `api_path` | string | `details.request.path` | C1 | live | Exactly what was changed |
+| `api_path` | string | `details.request.path` (redacted) | C1 | live | Exactly what was changed; emails in query strings are redacted |
 | `api_status` | int | `details.response.statusCode` | C1 | live | Did the change succeed |
 | `change_object` | string | derived from `api_path` | C1 | live | application, connection, role, user, log_stream, security_policy, mfa_policy, code… |
 | `accessed_secrets` | string | `details.accessedSecrets` | C1 | live | Which secrets a read returned |
@@ -100,7 +100,18 @@
 | `session_id` | string | `details.session_id` | C2 | live | Ties events of one login session |
 | `tracking_id` | string | `detail_data_tracking_id` | C2 | live | Auth0 transaction tracking |
 | `eb_id` | string | `id` | C1 | live | EventBridge envelope ID |
-| `forward_to_splunk` | boolean | derived | C1 | live | `false` for `resource_cleanup` (housekeeping noise) |
+| `pii_leak` | boolean | derived | C1 | live | A text column still looks like an email, JWT or bearer token after redaction |
+| `forward_to_splunk` | boolean | derived | C1 | live | `false` for `resource_cleanup` (housekeeping noise) and for any row with `pii_leak`. Splunk export must filter on it |
+
+## How sensitive values are handled
+
+| Data | Handling | Where |
+|---|---|---|
+| Username (email, phone, username) | Salted SHA-256 (`user_key`) plus masked hint (`user_masked`) | Base table |
+| Email embedded in `user_id`, `admin_actor_id`, `actor_key` | Connection prefix kept, rest hashed | Base table, `user_id` expression |
+| Free text: `description`, `error_message`, `api_path` | `redact_pii()`: JWTs, bearer tokens, emails, SSNs, phone numbers replaced with `[REDACTED_*]` | Base table |
+| Passwords, OTPs, secrets, request/response bodies | Never parsed into any column | Base table |
+| Anything redaction missed | `pii_leak` re-scan of every text column; row held back from Splunk | Gold table, DQ-14 |
 
 ## Never in this table
 

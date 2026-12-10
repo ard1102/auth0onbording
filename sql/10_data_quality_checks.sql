@@ -182,3 +182,13 @@ WHERE event_time >= current_timestamp() - INTERVAL 7 DAYS
   AND (event_code IN ('sapi', 'mgmt_api_read', 's', 'mfar') OR event_code LIKE 'gd\_%')
 GROUP BY event_code
 ORDER BY n DESC;
+
+-- DQ-14 PII gate: gold rows held back from Splunk because a text column still
+-- looks like an email, JWT or bearer token. Expected result: no rows.
+-- Any row means a redaction rule needs extending for that event code.
+SELECT event_code, count(*) AS held_back, min(event_time) AS first_seen, max(event_time) AS last_seen
+FROM cdl.auth0.auth0_soc_gold
+WHERE pii_leak
+  AND event_time >= current_timestamp() - INTERVAL 24 HOURS
+GROUP BY event_code
+ORDER BY held_back DESC;

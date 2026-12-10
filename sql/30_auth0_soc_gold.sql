@@ -8,6 +8,10 @@
 -- app_phi_scope) are present but NULL until those feeds exist, so Splunk
 -- field extractions and dashboards do not change when they are added.
 --
+-- Sensitive data: free text is redacted and embedded emails in IDs are hashed in
+-- the base table; pii_leak re-checks every text column here and sets
+-- forward_to_splunk = false on any hit (reported by DQ-14).
+--
 -- Not included on purpose: raw details, request/response bodies, _z_* columns,
 -- raw usernames, city and latitude/longitude (kept in the CDL base table only).
 -- =====================================================================
@@ -18,6 +22,7 @@ AS
 WITH logins AS (
   -- first-seen flags: computed over interactive and password-grant successes only
   SELECT e.*,
+         coalesce(e.error_message, e.description)                             AS reason_src,
          CASE WHEN e.event_code IN ('s', 'sepft') THEN
            min(CASE WHEN e.event_code IN ('s', 'sepft') THEN e.event_time END)
              OVER (PARTITION BY e.user_key, e.src_ip) = e.event_time END        AS is_new_ip_for_user,
@@ -170,6 +175,17 @@ SELECT
   l.tracking_id,
   l.eb_id,
 
+  -- PII gate: last check on every free-text column before Splunk.
+  -- A hit means redaction missed something: the row is held back (see DQ-14).
+  concat_ws(' ', l.reason_src, l.user_id, l.admin_actor_id, l.actor_key, l.api_path,
+            l.user_agent, l.app_name, l.connection, l.scope, l.session_id, l.tracking_id)
+    RLIKE '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}|eyJ[A-Za-z0-9_-]{8,}\\.[A-Za-z0-9_-]{8,}\\.|(?i)bearer\\s+[A-Za-z0-9._-]{16,}'
+                                                            AS pii_leak,
+
   -- Routing
-  l.event_code <> 'resource_cleanup'                        AS forward_to_splunk
+  l.event_code <> 'resource_cleanup'
+    AND NOT coalesce(concat_ws(' ', l.reason_src, l.user_id, l.admin_actor_id, l.actor_key, l.api_path,
+                               l.user_agent, l.app_name, l.connection, l.scope, l.session_id, l.tracking_id)
+          RLIKE '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}|eyJ[A-Za-z0-9_-]{8,}\\.[A-Za-z0-9_-]{8,}\\.|(?i)bearer\\s+[A-Za-z0-9._-]{16,}', false)
+                                                            AS forward_to_splunk
 FROM logins l;
