@@ -8,6 +8,7 @@ Three versions of the CDL intake form, kept separately for review, plus the old 
 | v1 | First CDL intake form (platform-level questions) | 35 min | about 65% |
 | v2 | Plain language, per-source PHI and event type, What happens next | 20 min | about 70% |
 | v3 | Split: Part 1 requestor, Part 2 technical owner per source | 15 min (plus 85 min across 5 technical owners) | about 80% |
+| v3.1 | v3 with wording fixes from the v3 test (not yet re-tested) | n/a | n/a |
 
 Each folder has the workbook, the form text, and the test results. `v3/comparison_all_versions.md` has the full scorecard and the decisions needed before go-live.
 
