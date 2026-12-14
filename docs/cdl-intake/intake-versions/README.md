@@ -1,0 +1,14 @@
+# CDL intake form versions
+
+Three versions of the CDL intake form, kept separately for review, plus the old Splunk questionnaire as a baseline.
+
+| Folder | What changed | Requestor time | Requestor confidence |
+| --- | --- | --- | --- |
+| baseline-splunk | Old Splunk New Data Onboarding questionnaire | 25 min | about 50% |
+| v1 | First CDL intake form (platform-level questions) | 35 min | about 65% |
+| v2 | Plain language, per-source PHI and event type, What happens next | 20 min | about 70% |
+| v3 | Split: Part 1 requestor, Part 2 technical owner per source | 15 min (plus 85 min across 5 technical owners) | about 80% |
+
+Each folder has the workbook, the form text, and the test results. `v3/comparison_all_versions.md` has the full scorecard and the decisions needed before go-live.
+
+**Note:** all test submissions are simulated role-play using a hypothetical eHR request. Names, systems, dates and answers in the `test_*` files are invented for testing the form and are not real data or real people's answers.
