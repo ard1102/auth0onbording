@@ -10,7 +10,8 @@ Three versions of the CDL intake form, kept separately for review, plus the old 
 | v3 | Split: Part 1 requestor, Part 2 technical owner per source | 15 min (plus 85 min across 5 technical owners) | about 80% |
 | v3.1 | v3 with wording fixes from the v3 test (not yet re-tested) | n/a | n/a |
 | v4 | General version for any log source: common core plus source category and category questions; tested on Auth0, firewalls, medical device fleet, AWS EKS | 20 to 30 min (avg 24) plus about 14 min per source | about 61% avg |
+| v5 | v4 plus target settings catalogue, residency and existing-feed questions, PCI scope, secondary category, Splunk form gaps (use cases, dashboard help); re-tested on eHR and the four v4 scenarios | avg 20 min plus about 13 min per source | about 75% avg |
 
-Each folder has the workbook, the form text, and the test results. `v3/comparison_all_versions.md` and `v4/comparison_v4_four_scenarios.md` have the scorecards and the decisions needed before go-live.
+Each folder has the workbook, the form text, and the test results. `v3/comparison_all_versions.md` `v4/comparison_v4_four_scenarios.md` and `v5/comparison_v5_five_scenarios.md` have the scorecards and the decisions needed before go-live.
 
 **Note:** all test submissions are simulated role-play using a hypothetical eHR request. Names, systems, dates and answers in the `test_*` files are invented for testing the form and are not real data or real people's answers.
