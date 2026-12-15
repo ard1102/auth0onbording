@@ -36,6 +36,7 @@ Every question must feed either the **onboarding priority** or the **onboarding 
 | PCI scope for CDL and Splunk | B3a |
 | Approval path (CR, PRA, SLC, DPA, or regulated / SaaS / PCI path) | B2, B3a, T10 |
 | Day-to-day onboarding contact | A3a |
+| Issues and incidents contact (feed outages, data problems, security incidents; seeds the handoff Contacts tab) | A3b |
 | Teams to engage | D Technical owner, T11, D Notes |
 | Existing feed cutover (keep or replace) | T7 |
 | Retention configuration | C3 (detail confirmed with Legal) |
