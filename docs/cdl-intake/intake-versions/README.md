@@ -13,6 +13,7 @@ Three versions of the CDL intake form, kept separately for review, plus the old 
 | v5 | v4 plus target settings catalogue, residency and existing-feed questions, PCI scope, secondary category, Splunk form gaps (use cases, dashboard help); re-tested on eHR and the four v4 scenarios | avg 20 min plus about 13 min per source | about 75% avg |
 | v6 (lite) | Only questions that set onboarding priority or prepare the onboarding environment; coverage map included. Tested on 5 scenarios alongside the Splunk form | avg 11.6 min (Splunk 12.8) plus about 8 min per source | about 76% (Splunk 50%) |
 | v6.1 | v6 plus contacts, criticality, retirement, GxP, backfill, per-source internet exposure, per-environment grid, onboard-first environment, post go-live duties (not yet re-tested) | n/a | n/a |
+| v7 | Manager's brief: who you are and what you expect, PRA and DPP documents replace classification questions, no Part 2 (not yet tested) | about 10 min (estimate) | n/a |
 
 Each folder has the workbook, the form text, and the test results. `v3/comparison_all_versions.md` `v4/comparison_v4_four_scenarios.md` `v5/comparison_v5_five_scenarios.md` and `v6/comparison_v6_v5_splunk.md` have the scorecards and the decisions needed before go-live.
 
