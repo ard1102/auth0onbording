@@ -1,6 +1,6 @@
 # CDL Intake Form, version 6 (lite)
 
-**Part 1** is for the requestor: 13 short questions plus a list of log sources, about 15 minutes. **Part 2** goes to the technical owner of each log source: about 10 minutes per source. Questions marked "only if" appear only when they apply.
+**Part 1** is for the requestor: 14 short questions plus a list of log sources, about 15 minutes. **Part 2** goes to the technical owner of each log source: about 10 minutes per source. Questions marked "only if" appear only when they apply.
 
 R = required, O = optional, C = only if it applies.
 
@@ -13,6 +13,7 @@ R = required, O = optional, C = only if it applies.
 | A1 | Platform, service or device estate name | Short text | R |
 | A2 | What does it do, and who or what relies on it? (1 to 2 sentences) | Short text | R |
 | A3 | Business owner (name, team, email) | Short text | R |
+| A3a | Onboarding contact: the person the CDL team works with day to day during onboarding (name, team, email, phone). Write "Same" if it is the business owner. | Short text | R |
 | A4 | Where does it run? (select all) | Multi-select: Company data center / Company site (office, plant, lab) / Customer sites (for example hospitals) / AWS / Azure / Google Cloud / Vendor SaaS / Devices in the field / Not sure | R |
 | A5 | Where is it located, and whose data does it handle? | Dropdown: US only / EU only / Both US and EU / US-based but handles EU residents' data / Other / Not sure | R |
 

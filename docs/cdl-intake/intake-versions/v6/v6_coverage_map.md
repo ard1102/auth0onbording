@@ -35,6 +35,7 @@ Every question must feed either the **onboarding priority** or the **onboarding 
 | Masking and Privacy scope | B3, B3a, B3b, T9 |
 | PCI scope for CDL and Splunk | B3a |
 | Approval path (CR, PRA, SLC, DPA, or regulated / SaaS / PCI path) | B2, B3a, T10 |
+| Day-to-day onboarding contact | A3a |
 | Teams to engage | D Technical owner, T11, D Notes |
 | Existing feed cutover (keep or replace) | T7 |
 | Retention configuration | C3 (detail confirmed with Legal) |
